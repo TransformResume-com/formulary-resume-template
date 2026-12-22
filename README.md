@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/formulary-resume-template?ref=github)
 
-![Formulary Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a29851-bb28-70ef-8f2b-4dd1413022f6/1797865011388.webp)
+![Formulary Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a29851-bb28-70ef-8f2b-4dd1413022f6/1797923573213.webp)
 
 [Download the sample PDF](formulary-resume-template.pdf)
 
