@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for pharmacists and fresh pharmacy graduates. A pale strip of registration and licence cards sits right under the header, followed by education and experience with a dispensing and counselling line for each job. Blue-green headings in a book serif over a clean sans body, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for pharmacists and fresh pharmacy graduates.
+
+## Keywords
+
+Formulary resume template, Formulary resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
